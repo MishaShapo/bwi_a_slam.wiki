@@ -4,7 +4,7 @@ Use the gmapping launch file for the respective version of BWI Bot
 
 v2:    
     
-    roslaunch segbot_navigation robot_with _gmapping_v2.launch
+    roslaunch segbot_navigation robot_with_gmapping_v2.launch
 
 v3: First must change velodyne laser range max from 40 to 80 in the following file
 
